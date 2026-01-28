@@ -1,0 +1,483 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+<title>infobank</title>
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/Inpublic.css" />
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/Inhome.css" />
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/InArticle.css" />
+<script type="text/javascript" src="http://bjinfobank.com:80/Jscript/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="http://bjinfobank.com:80/Jscript/jquery.highlight.js"></script>
+<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Fc69f27ad39d01ca2dde8645fb268cd6c' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script language="JavaScript">
+
+function key(){
+if(event.shiftKey){
+alert("欢迎访问www.bjinfobank.com!");}
+//禁止Shift
+if(event.altKey){
+alert("欢迎访问www.bjinfobank.com!");}
+//禁止Alt
+if(event.ctrlKey){
+alert("欢迎访问www.bjinfobank.com!");}
+//禁止Ctrl
+return false;}
+document.onkeydown=key;
+if (window.Event)
+document.captureEvents(Event.MOUSEUP);
+function nocontextmenu(){
+event.cancelBubble = true
+event.returnValue = false;
+return false;}
+function norightclick(e){
+if (window.Event){
+if (e.which == 2 || e.which == 3)
+return false;}
+else
+if (event.button == 2 || event.button == 3){
+event.cancelBubble = true
+event.returnValue = false;
+return false;}
+}
+//禁右键
+document.oncontextmenu = nocontextmenu;   // for IE5+
+document.onmousedown = norightclick;   // for all others
+function stop(){ 
+    alert("欢迎访问www.bjinfobank.com!");
+    return false; 
+    } 
+ document.oncontextmenu=stop;
+</script>
+
+<style type="text/css">
+.highlight {color:#CC0000;}
+.bgnewstable{ width:600px; margin:0px auto; font-size:12px; font-weight:normal; border-collapse:collapse;border:none; table-layout: automatic;}
+.bgnewstd{line-height:25px;border: 1px solid #4194D8; border-collapse:collapse;  white-space: nowrap;}
+</style>
+<script language="JavaScript" type="text/javascript">
+//高亮
+/**
+$(function(){  
+         var myiws='["信贷","银行","金融"]'
+        if(myiws!=''){
+          $("#title").highlight(myiws)
+          $("#text").highlight(myiws)
+           $("#xiangguan").highlight(myiws)
+         }
+        
+   })**/
+   
+   String.prototype.trim = function() {
+    	return this.replace(/(^\s+)|\s+$/g, "");
+	}
+   	
+
+function dozoom(size){ //字体大小变化
+		document.getElementById("text").style.fontSize=size+'px'
+	}
+	
+	function updateLables(){
+		var clLable = document.getElementById("clLable");
+		var areaLable = document.getElementById("areaLable");
+		var db = "HK";
+		if("SS"==db)
+			clLable.innerText="股票简称：";
+		else if("JK"==db)
+			clLable.innerText="疾病分类：";
+		else if("FL"==db)
+			areaLable.innerText="颁文机构：";
+		else if("RW"==db)
+			clLable.innerText="职业分类：";
+		else if("OG"==db){
+			areaLable.innerText="级别分类：";
+			clLable.innerText="机构分类：";
+		}
+	}
+
+	function  download() { 
+		var a=document.getElementById('translateLink').innerHTML;
+		if(a.length>=4){
+			a=a.substring(a.length-4, a.length);
+		}
+	    window.location.href = "http://bjinfobank.com:80/DataList.do?method=Download&id=82073&db=HK&tableName=HK2015&ch="+a;
+	} 
+</script>
+</head>
+
+<body onload="dozoom(16)" onselectstart="return false;" onpaste="return false;" >
+<div id="bankTitle">
+	<div id="bTitle">
+		<div class="btLeft">
+			<table cellpadding="0" cellspacing="0" class="btTab1">
+				<tr>
+					<td class="btTab1td1">您好，ZYCJDXTSG&nbsp;&nbsp;欢迎来到资讯行！</td>
+				</tr>
+			</table>
+		</div>
+		<div style="width:256px; float:left; display:inline; margin-left:184px;" >
+			<table cellpadding="0" cellspacing="0" style="width:216px; text-align:right; vertical-align:middle; padding-top:3px;">
+				<tr>
+					<td style="width:30px;"><img src="http://bjinfobank.com:80/indexShow/image/helpi.png" width="16" height="16" /></td>
+					<td style="width:50px;"><a href="http://bjinfobank.com:80/about/InbankAboutWorld.jsp" style="color:#333333;">在线帮助</a></td>
+					<td style="width:30px;"><img src="http://bjinfobank.com:80/indexShow/image/extie.png" width="18" height="18" /></td>
+					<td style="width:50px;"><a href="http://bjinfobank.com:80/UserLoginAction.do?method=UserQuit" style="color:#333333;">退出服务</a></td>
+					<td width="56px">
+					<a id="translateLink" style="color:#4290D0;font-weight:bolder;"><script language="javascript">document.write("\u4e2d\u6587\u7e41\u4f53");</script></a>
+
+					</td>
+				</tr>
+			</table>
+		</div>
+		<div class="clearfix"></div>
+	</div>
+</div><!-- head end -->
+
+<div id="bankbody">
+	<div class="bbbtitle">
+		<div class="bbbtn" style="*margin-top:-10px;">
+			<a href="http://bjinfobank.com:80"><img src="http://bjinfobank.com:80/indexShow/image/blogo.png" width="212" height="60"/></a>
+		</div>
+		<div class="bbbtword" style="padding-top:65px;*padding-top:57px;">
+			14个数据库 1000多种主流媒体 1000多万篇专业报道
+		</div>
+		<div class="clearfix"></div>
+	</div>
+	<div class="bbbody">
+		<div class="bbbleft">
+			<div class="bmartic">
+				<table cellpadding="0" cellspacing="0" class="tictab">
+					<tr>
+						<td width="577">您当前所在的位置： <a href="http://bjinfobank.com:80">首页</a>>><a href="#">检索列表</a>>> 福州美锦能源拟获平安银行100亿元共设产业基金</td>
+						<td width="100">
+						
+							 <a href="javascript:window.print();">打印</a>  
+				<a href="
+				
+				
+			    
+			    #
+			    
+				
+				">本文链接</a>
+						</td>
+					</tr>
+				</table>
+			</div>
+			<div class="bmtitle" >
+				<h2 id="title">福州美锦能源拟获平安<font color="red">银行</font>100亿元共设产业基金</h2>
+				<table width="100%" style="border:0px solid red;margin-top:10px;">
+				<tr><td align="left" style="padding-left:10px;width:220px;">
+					<table>
+						<tr>
+							<td align=left>
+								<span  class='titlespan'><span id='clLable'>行业分类：</span><span>基金/银行/能源/上市公司</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td align=left>
+								<span class='titlespan'>发布时间：2015-03-18</span>
+							</td>
+							
+						</tr>
+					</table>
+				</td>
+				<td align="left">
+					<table>
+						<tr><td align=left>
+								<span class='titlespan'>
+									<span id="areaLable">地区分类：</span>
+									<span>山西/福州</span>
+								</span>
+								
+							</td>
+						</tr>
+						<tr>
+							<td align=left>
+								<span class='titlespan'>来源：中国证券报</span>
+							</td>
+						</tr>
+					</table>
+				</td>
+				<td align="left">
+					<table>
+						<tr><td align=left>
+								<span>字数：1020</span>	
+							</td>
+						</tr>
+						<tr>
+							<td align=left>
+								<span>字号：<a href="javascript:dozoom(16)">大&nbsp;&nbsp;</a><a href="javascript:dozoom(14)">中</a>
+								<a href="javascript:dozoom(12)">小</a></span>
+								<a href="javascript:download()">下载</a> 
+							</td>
+						</tr>
+					</table>
+				</td>
+				</tr>
+				</table>
+			</div>
+			<div class="bmainbody2" id="text">
+				美锦能源（000723）3月18日晚公告，公司近日与平安<font color="red">银行</font>股份有限公司签署《产业基金合作框架协议》。就共同发起设立平安美锦（暂定）产业基金及相关业务同意建立合作伙伴关系，并达成协议。协议规定，在符合国家法律法规及美锦集团授信风险政策的前提下，平安<font color="red">银行</font>给予美锦集团非承诺意向性合作额度人民币100亿元。
+<p class="p_content">协议规定，在合作期间内，双方将主要以共同设立一个或多个产业基金的形式进行对外投资合作，在符合相关法规的前提下，产业基金可选择采用契约制、有限合伙制、或公司制等法律结构，产业基金对具体项目的投资可以采用包括但不限于股权投资、债权投资、或股权加债权混合投资等方式。
+</p><p class="p_content">美锦能源表示，美锦集团产业实力强大，平安<font color="red">银行</font>具有项目体量大、并购整合机会多、客户基础优良等独特的优势，具有推广产业基金的有利条件。双方合作属于强强联合，对上市公司的发展有着积极影响。
+</p><p class="p_content">有煤炭行业券商研究员对记者表示，去年以来，在国内煤炭行业景气度持续下滑的背景下，为加快山西省焦化行业结构调整，山西省提出了焦化行业兼并重组目标，并第一批67个焦化兼并重组主体及所属企业已经正式确立，美锦能源大股东美锦能源集团便位列其中，这意味着尽管面对焦炭业务销量和价格双下滑不利影响下的美锦能源，有望通过焦炭行业重组为提振公司业绩提供动力。他认为，此番平安<font color="red">银行</font>拟斥百亿巨资支持美锦能源设立产业基金，其矛头直指美锦能源未来获得的并购重组机遇。
+</p><p class="p_content">他进一步指出，按照山西焦化行业兼并重组的规划，未来打造4个1000万吨级的焦化园区(或集中区)，3个1000万吨级和10个500万吨级特大型企业，全省前15位焦化企业产能占全省动态控制产能比例达到70%以上。目前美锦能源控制的焦炭产能在400万吨以上水平，距离千万吨级的目标规模还存在较大空间。“相信，美锦能源未来将在整合主体资质及平安<font color="red">银行</font>雄厚资金支持下，迅速在资源整合中扩大市场份额，进而带来公司业绩快速成长”，他说。
+</p><p class="p_content">值得注意的是，美锦能源同日公告， 公司日前收到山东省高级人民法院于2015年1月8日作出的《民事裁定书》，平安<font color="red">银行</font>股份有限公司济南分行与被告山西联合煤焦股份有限公司、美锦集团借款合同纠纷一案，并向山东省高级人民法院提出财产保全申请，该院经审查认为符合法律规定，裁定冻结被告<font color="red">银行</font>存款171,329,168元或查封、扣押其相应价值的其他财产；并据此将美锦集团持有的本公司8,300万股限售流通股股份等资产予以冻结。
+
+</p>
+			</div>
+			<div class="clearfix"></div>
+			<div class="bleftRelated1" id="xiangguan">
+						<h4>相关文章：</h4>
+						<table >
+						
+							<tr>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=1489965&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">福州美锦能源拟投建氢能汽车产业园预计总投资100亿元 </a></p></td>
+								<td style="float: right;" align="right"><span >2019-03-25</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=82571&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">山西美锦集团联手平安银行共同发起设立产业基金 </a></p></td>
+								<td style="float: right;" align="right"><span >2015-03-18</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=1490076&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">福州美锦能源拟参投氢能汽车产业园 </a></p></td>
+								<td style="float: right;" align="right"><span >2019-03-25</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=735696&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">福州美锦能源2016年度净利润有望超6亿元 </a></p></td>
+								<td style="float: right;" align="right"><span >2017-01-16</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=93886&db=HK&tableName=HK2025&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">共设100亿基金.长三角新能源汽车产业协作等领域重点项目(事项)签约 </a></p></td>
+								<td style="float: right;" align="right"><span >2025-06-09</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=544896&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">平安银行与河南省政府发起400亿元文旅产业基金 </a></p></td>
+								<td style="float: right;" align="right"><span >2016-06-27</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=1043587&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">山西美锦能源拟现金收购锦富煤业100%股权 </a></p></td>
+								<td style="float: right;" align="right"><span >2017-11-09</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=500015&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">海南海航集团获建设银行300亿元授信共同成立产业基金 </a></p></td>
+								<td style="float: right;" align="right"><span >2016-05-06</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=1693300&db=HK&tableName=HK2015&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">北京美吉姆拟参与设立规模100亿元教育产业基金 </a></p></td>
+								<td style="float: right;" align="right"><span >2019-12-13</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+							<tr>
+								
+								<td style="float: left; width: 550px;" ><p><a href="DataList.do?method=DataView&id=434839&db=HK&tableName=HK2020&view=&str=FFF4fe1;FFF8d37;,;FFF94f6;FFF884c;,;FFF91d1;FFF878d;">拟投资100亿元曹德旺旗下基金会筹建福州"福耀科技大学" </a></p></td>
+								<td style="float: right;" align="right"><span >2021-05-06</span></td>
+								
+							</tr>
+
+
+
+
+
+						
+						</table>
+			</div>
+		</div>
+		<!---->
+		
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+<title>infobank</title>
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/Inpublic.css" />
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/Inhome.css" />
+<script language="javascript">
+  
+</script>
+</head>
+
+<body>
+<div class="bbbright">
+			<div class="todaynews">
+				<div class="newstop"><img src="http://bjinfobank.com:80/indexShow/image/rhelp.png" width="266" height="17" /></div>
+					<p class="newslist1">
+					<a href="#" onClick="javascipt:window.open('http://bjinfobank.com:80/indexShow/QQ.jsp','','width=740,height=300，resize=0,scrollbars=0')" class="newslista1">
+					●&nbsp;<img src="http://bjinfobank.com:80/indexShow/image/qq.png" alt="" /><span style="vertical-align:super; padding-left:5px;">QQ在线联系</span></a></p>
+					<p class="newslist1">●&nbsp;传　　真：　（8610）84131720</p>
+					<p class="newslist1">●&nbsp;电　　话：　（8610）84134405/6</p>
+
+					<!--  <p class="newslist2"><a href="#" class="boxtaba2">更多>></a></p>-->
+			</div>
+			<div class="clearfix"></div><!---->
+			<div class="bbrpro">
+				<div class="newstop"><img src="http://bjinfobank.com:80/indexShow/image/bankpro.png" width="266" height="17" /></div>
+				<a href="http://www.soshoo.com"><img src="http://bjinfobank.com:80/indexShow/image/sosho.png" width="238" height="54" style="margin-left:-17px;"/></a>
+			</div>
+			<div class="clearfix"></div>
+		</div>
+</body>
+</html>
+
+		<div class="clearfix"></div>
+	</div>
+</div>
+<script type="">
+	updateLables();
+</script>
+<!--body end -->
+<!--foot-->
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+<title>infobank foot</title>
+<link rel="stylesheet" href="http://bjinfobank.com:80/indexShow/css/Inpublic.css" />
+</head>
+
+<body>
+<div id="bankfoot">
+	<p><a href="http://bjinfobank.com:80/about/InbankAboutCompany.jsp">关于我们</a> | <a href="http://bjinfobank.com:80/about/InbankAboutContact.jsp">联系我们</a> | <a href="http://bjinfobank.com:80/about/InbankAboutService.jsp">客户服务</a> | <a href="http://bjinfobank.com:80/about/InbankAboutWorld.jsp">帮助中心</a> |<a href="http://bjinfobank.com:80/about/InbankAboutStruct.jsp">网站导航</a></p>
+</div>
+<div id="bfoot">
+	
+	<p>数据最新更新：2025年08月18日</p>
+	<p><a href="http://www.infobank.cn">中国资讯行（国际）有限公司</a>China INFOBANK (International) Limited.&nbsp;&nbsp;&nbsp;&nbsp;京ICP证090496号;&nbsp;<img src="http://bjinfobank.com:80/image/beian.png" /><a  href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802028314">京公网安备 11010802028314号</a></p>
+	<p>Copyright &copy; 2000 INFOBANK 版权所有. <span>INFOBANK is The Registered Service Mark of China INFOBANK (International) Limited.</span></p>
+</div>
+</body>
+</html>
+
+
+<script type="text/javascript" src="http://bjinfobank.com:80/Jscript/tw_cn.js" ></script>
+<script type="text/javascript">
+var defaultEncoding = 0; //默认是否繁体，0-简体，1-繁体
+var translateDelay = 0; //延迟时间,若不在前, 要设定延迟翻译时间, 如100表示100ms,默认为0
+var cookieDomain = "http://www.soshoo.com"; //Cookie地址, 一定要设定, 通常为你的网址
+var msgToTraditionalChinese = "中文繁體"; //默认切换为繁体时显示的中文字符
+var msgToSimplifiedChinese = "中文简体"; //默认切换为简体时显示的中文字符
+var translateButtonId = "translateLink"; //默认互换id
+
+translateInitilization();
+
+</script>
+</body>
+</html>
